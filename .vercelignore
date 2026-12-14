@@ -1,0 +1,8 @@
+node_modules
+.next
+.claude
+.env*
+!.env.example
+engine/cpp/build*
+engine/rust/target
+coverage
