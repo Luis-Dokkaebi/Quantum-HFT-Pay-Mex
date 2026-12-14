@@ -1,0 +1,12 @@
+[package]
+name = "kiilonova-core"
+version = "0.1.0"
+edition = "2021"
+description = "Typed money/units and a deterministic pre-trade risk gate (research prototype, paper trading only)."
+license = "UNLICENSED"
+publish = false
+
+[dependencies]
+
+[profile.release]
+debug = false

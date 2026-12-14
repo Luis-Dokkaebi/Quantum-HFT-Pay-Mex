@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 380" role="img" aria-label="PAYMEX BTC">
+  <title>PAYMEX BTC</title>
+  <g fill="#000000">
+    <g transform="translate(100 66) scale(0.196)">
+      <rect x="213" y="10" width="217" height="260" rx="95"/>
+      <rect x="490" y="10" width="217" height="260" rx="95"/>
+      <path d="M0 280Q0 173 107 173L822 173Q927 173 927 285L927 600L715 600L715 425Q715 400 677 385L265 385Q217 390 213 438L213 850Q227 885 247 888L430 888L430 1152A108 108 0 0 1 213 1152L213 1100L107 1100Q0 1100 0 995Z"/>
+      <rect x="497" y="670" width="342" height="342" rx="28"/>
+    </g>
+    <text x="345" y="248" font-family="'Archivo Black','Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="196" textLength="1515" lengthAdjust="spacingAndGlyphs">PAYMEX BTC</text>
+  </g>
+</svg>
