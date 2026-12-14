@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="493 330 947 1270" role="img" aria-label="Pay Mex">
+  <title>Pay Mex</title>
+  <g fill="#FFFFFF">
+    <rect x="716" y="340" width="217" height="260" rx="95"/>
+    <rect x="993" y="340" width="217" height="260" rx="95"/>
+    <path d="M503 610Q503 503 610 503L1325 503Q1430 503 1430 615L1430 930L1218 930L1218 755Q1218 730 1180 715L768 715Q720 720 716 768L716 1180Q730 1215 750 1218L933 1218L933 1482A108 108 0 0 1 716 1482L716 1430L610 1430Q503 1430 503 1325Z"/>
+    <rect x="1000" y="1000" width="342" height="342" rx="28"/>
+  </g>
+</svg>
