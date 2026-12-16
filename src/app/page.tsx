@@ -8,6 +8,7 @@ import { PRODUCTS } from "@/content/products";
 import { VENTURES } from "@/content/ventures";
 import { DEMOS } from "@/content/demos";
 import { OrquestacionN4 } from "@/components/OrquestacionN4";
+import { VentureN4 } from "@/components/VentureN4";
 
 const PILLARS = [
   { href: "/kiilonova", t: "Kiilonova", role: { es: "Motor tecnológico", en: "Technology engine" }, d: { es: "Interpreta información, construye contexto, coordina agentes especialistas, evalúa resultados y gobierna procesos con evidencia.", en: "Interprets information, builds context, coordinates specialist agents, evaluates results and governs processes with evidence." } },
@@ -28,6 +29,7 @@ export default function Home() {
   const priority = VENTURES.filter((v) => v.priority).sort((a, b) => (a.priority! < b.priority! ? -1 : 1));
   return (
     <>
+      <VentureN4 venture="04" />
       <OrquestacionN4 sitio="Pay Mex Quantum HFT" modulo="Ejecución cuantitativa de alta frecuencia" />
       <section className="hero" aria-labelledby="hero-title">
         <div className="container hero-grid">
