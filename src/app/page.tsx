@@ -8,6 +8,7 @@ import { PRODUCTS } from "@/content/products";
 import { VENTURES } from "@/content/ventures";
 import { DEMOS } from "@/content/demos";
 import { OrquestacionN4 } from "@/components/OrquestacionN4";
+import { DualidadN4 } from "@/components/DualidadN4";
 import { VentureN4 } from "@/components/VentureN4";
 
 const PILLARS = [
@@ -31,6 +32,7 @@ export default function Home() {
     <>
       <VentureN4 venture="04" />
       <OrquestacionN4 sitio="Pay Mex Quantum HFT" modulo="Ejecución cuantitativa de alta frecuencia" />
+      <DualidadN4 sitio="Pay Mex Quantum HFT" modulo="Ejecución cuantitativa de alta frecuencia" />
       <section className="hero" aria-labelledby="hero-title">
         <div className="container hero-grid">
           <div>
